@@ -2,7 +2,7 @@
 
 This is a description of the API exposed by the Bolt server.
 
-For the JavaScript client API, see [here](ijavascrpt-api)
+For the JavaScript client API, see [here](javascript-api)
 
 ## GET: /users
 
