@@ -14,7 +14,7 @@ When the Bolt server is started:
 On the front end, navigate to *{{protocol}}*://*{{host}}*:*{{port}}*
 * Bolt will check to see if there are any registered users,
     * If there are no registered users Bolt will assume this is a fresh deployment:
-        * Bolt will show the *setup* view to guide the user in setting up the environment.
+        * Bolt will show the [setup](views#setup) view to guide the user in setting up the environment.
     * If there are registered users Bolt will check for a current session (a logged-in user):
-        * If there is no logged-in user Bolt will show the *login* view.
-        * If there is a logged-in user Bolt will show the *index* view, which will in turn (perhaps automatically) lead the user to an app that serves as the home page.
+        * If there is no logged-in user Bolt will show the [login](views#login) view.
+        * If there is a logged-in user Bolt will show the [index](views#index) view, which will in turn (perhaps automatically) lead the user to an app that serves as the home page.
