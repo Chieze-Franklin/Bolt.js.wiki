@@ -23,3 +23,6 @@ This object represents information about an app. It is returned primarily by the
     }
 }
 </pre>
+
+## error
+No schema for error objects yet.
