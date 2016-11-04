@@ -38,3 +38,15 @@ The schema here is identical to that of an [app-info object](#app-info), with th
 
 ## error
 No schema for error objects yet.
+
+## user
+This object represents a user. It is returned by Bolt endpoints like [/user](API#get-user) and [/users](API#get-users).
+
+### schema
+<pre>
+{
+    blocked: Boolean, //a value to determine if the user has been blocked from accessing Bolt
+    username: String, //the process ID of the process in which the app is running
+    visits: Number //the number of times the user has logged into into Bolt
+}
+</pre>
