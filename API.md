@@ -1,6 +1,8 @@
 #Introduction
 This is a description of the API exposed by the Bolt server. Most of the responses returned are [Bolt responses](bolt-response), and all Bolt responses contain [status codes](bolt-status-codes).
 
+The endpoint notation used here is that of [Express](http://expressjs.com/).
+
 For the JavaScript client API, see [here](javascript-api).
 
 ## GET: /
@@ -24,6 +26,19 @@ Gets the app info of the app with the specified name.
 ###response
 * If the app is found, the <code>status</code> field of the response should be <code>200</code> and the <code>body</code> field of the response should hold an [app-info object](objects#app-info).
 * If the app is not found, the <code>status</code> field of the response should not be <code>200</code> and the <code>error</code> field of the response should hold an [error object](objects#error).
+
+## GET: /app-start/:app
+Starts the server of the app with the specified name.
+
+###response
+* If the app is found, the <code>status</code> field of the response should be <code>200</code> and the <code>body</code> field of the response should hold an [app-start object](objects#app-start).
+* If the app is not found, the <code>status</code> field of the response should not be <code>200</code> and the <code>error</code> field of the response should hold an [error object](objects#error).
+
+###security
+A check is made to see if the current user has the right to start an app. For startup apps, no such check is made.
+
+###note
+Calling this endpoint multiple times for a particular app does not start multiple servers for it. If an app's server is already running then a new one will not be started.
 
 ## GET: /users
 Returns an array of all registered users.
