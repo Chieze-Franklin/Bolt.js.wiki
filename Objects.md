@@ -24,5 +24,17 @@ This object represents information about an app. It is returned primarily by the
 }
 </pre>
 
+## app-start
+This object represents information about an app that is running. It is returned primarily by the Bolt endpoint [/app-start](API#get-app-startapp).
+
+### schema
+The schema here is identical to that of an [app-info object](#app-info), with the following additions:
+<pre>
+{
+    pid: Number, //the process ID of the process in which the app is running
+    port: Number, //the port on which the app's server is running
+}
+</pre>
+
 ## error
 No schema for error objects yet.
