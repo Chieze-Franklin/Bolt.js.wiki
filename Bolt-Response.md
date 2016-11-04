@@ -2,8 +2,8 @@
 
 Bolt always returns a JSON response (except for the UI endpoint <code>'/'</code>). Every such response is returned with a HTTP status code of 200. This means that if the request got to Bolt, the response would containing status code 200. Every JSON response contains the following fields:
 * [status](#status)
-* [type](#type)
-* [message](#message)
+<s>* type</s>
+<s>* message</s>
 
 If a response body is to be returned to the user, the JSON response will contain the following fields:
 * [body](#body)
@@ -29,11 +29,5 @@ This field contains a message that can be displayed to the user in the event of 
 ## error_user_title
 This field contains a short title that can be displayed to the user in the event of an error. The language of the title is based on the locale of the [Bolt request](bolt-request). It may be undefined if no error was thrown or if the version of the Bolt server in use does not support it.
 
-## message
-This field contains a human-readable description of the response.
-
 ## status
 This field contains the [Bolt status code](bolt-status-codes) of the response.
-
-## type
-This field contains the type of response.
