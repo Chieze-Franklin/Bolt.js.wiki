@@ -44,12 +44,8 @@ Calling this endpoint multiple times for a particular app does not start multipl
 Returns an array of all registered users.
 
 ###response
-Response is an array, where each array element has the schema:  
-<pre>
-{
-    username: String
-}
-</pre>
+* If no error occurs, the <code>status</code> field of the response should be <code>200</code> and the <code>body</code> field of the response should hold an array of [user objects](objects#user).
+* If an error occurs, the <code>status</code> field of the response should not be <code>200</code> and the <code>error</code> field of the response should hold an [error object](objects#error).
 
 ###note
 This collection is expected to be empty on first launch of Bolt.
