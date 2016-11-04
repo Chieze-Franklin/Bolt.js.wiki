@@ -6,10 +6,10 @@ The endpoint notation used here is that of [Express](http://expressjs.com/).
 For the JavaScript client API, see [here](javascript-api).
 
 The following endpoints are described here:
-* [GET: /](#)
-* [GET: /](#)
-* [GET: /](#)
-* [GET: /](#)
+* [GET: /](#get)
+* [GET: /app/:app](#get-appapp)
+* [GET: /app-info/:app](#get-app-infoapp)
+* [GET: /app-start/:app](#get-app-startapp)
 * [GET: /users](#get-users)
 
 ## GET: /
