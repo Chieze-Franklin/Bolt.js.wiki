@@ -9,7 +9,7 @@ Starting bolt is as simple as <code>node bolt</code>. Bolt is designed to be sel
 When the Bolt server is started:
 * It starts the mongod server,
 * It creates a connection to the mongod server,
-* It runs [startup apps](startup-apps).
+* It runs [startup apps](#startup-apps).
 
 On the front end, navigate to *{{protocol}}*://*{{host}}*:*{{port}}*
 * Bolt will check to see if there are any registered users,
