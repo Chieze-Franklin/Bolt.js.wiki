@@ -13,14 +13,17 @@ Response is a HTML page that may contain template information that is processed 
 This runs the app with the specified name (using default options).
 
 ###response
-================
+* If the app is found, the <code>status</code> field of the response should be <code>200</code> and:
+    * If the app has a server, the response redirects to the app's <code>bolt_index</code> endpoint (specified in the app's package.json) after the server is started.
+    * If the app has no server a response with no <code>body</code> is returned.
+* If the app is not found, the <code>status</code> field of the response should not be <code>200</code> and the <code>error</code> field of the response should hold an [error object](objects#error).
 
 ## GET: /app-info/:app
 Gets the app info of the app with the specified name.
 
 ###response
 * If the app is found, the <code>status</code> field of the response should be <code>200</code> and the <code>body</code> field of the response should hold an [app-info object](objects#app-info).
-* If the app is not found, the <code>status</code> field of the response should not be <code>200</code> and the <code>error</code> field of the response should hold an error object.
+* If the app is not found, the <code>status</code> field of the response should not be <code>200</code> and the <code>error</code> field of the response should hold an [error object](objects#error).
 
 ## GET: /users
 Returns an array of all registered users.
