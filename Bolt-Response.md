@@ -2,8 +2,8 @@
 
 Bolt always returns a JSON response (except for the UI endpoint <code>'/'</code>). Every such response is returned with a HTTP status code of 200. This means that if the request got to Bolt, the response would containing status code 200. Every JSON response contains the following fields:
 * [status](#status)
-<s>* type</s>
-<s>* message</s>
+* <s>type</s>
+* <s>message</s>
 
 If a response body is to be returned to the user, the JSON response will contain the following fields:
 * [body](#body)
