@@ -5,6 +5,13 @@ The endpoint notation used here is that of [Express](http://expressjs.com/).
 
 For the JavaScript client API, see [here](javascript-api).
 
+The following endpoints are described here:
+* [GET: /](#)
+* [GET: /](#)
+* [GET: /](#)
+* [GET: /](#)
+* [GET: /users](#get-users)
+
 ## GET: /
 This is the only UI endpoint exposed by the Bolt server. It is not to be called by apps running on Bolt but is to handle the beginning of a user's interaction with Bolt. This is the endpoint that determines which of the [index](views#index), [login](views#login), [setup](views#setup) views is to be shown.
 
