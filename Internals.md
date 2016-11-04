@@ -4,11 +4,13 @@ This document presents some internal details a developer may need to be aware of
 ## superagent
 A lot of the requests sent by the Bolt server are sent using superagent. See [documentation](http://visionmedia.github.io/superagent/).
 
+<pre>
 npm install superagent --save
 
 ...
 
 var superagent = require('superagent');
+</pre>
 
 For some reason yet unknown to me superagent does not work with relative paths.  
 <pre>
@@ -27,4 +29,4 @@ superagent
     });
 </pre>
 
-Also (and very important too), as at the time of this writing, superagent requires that an endpoint returning a JSON response explicitly mark the response <code>'Content-Type'</code> as <code>'application/json'</code>. Failure to do this would mean that the <code>body</code> field of the superagent response may be undefined, making it impossible to get the response returned from an endpoint. For this reason avoid using superagent to call external endpoints since we are in no position to know if <code>'Content-Type'</code> is appropriately set.
+Also (and very important too), as at the time of this writing, superagent requires that an endpoint returning a JSON response explicitly mark the response <code>'Content-Type'</code> as <code>'application/json'</code>. Failure to do this would mean that the <code>body</code> field of the superagent response may be undefined, making it impossible to get the response returned from that endpoint. For this reason avoid using superagent to call external endpoints since we are in no position to know if <code>'Content-Type'</code> is appropriately set.
