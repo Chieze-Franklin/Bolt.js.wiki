@@ -24,16 +24,16 @@ This field contains the error object that was thrown during the processing of a 
 This field contains a value that can be used to locate the trace log for the error thrown. It may be undefined if no error was thrown or if the version of the Bolt server in use does not support it.
 
 ## error_user_message
-This field contains a message that can be displayed to the user in the event of an error. The language of the message is based on the locale of the API request. It may be undefined if no error was thrown or if the version of the Bolt server in use does not support it.
+This field contains a message that can be displayed to the user in the event of an error. The language of the message is based on the locale of the [Bolt request](bolt-request). It may be undefined if no error was thrown or if the version of the Bolt server in use does not support it.
 
 ## error_user_title
-This field contains a short title that can be displayed to the user in the event of an error. The language of the title is based on the locale of the API request. It may be undefined if no error was thrown or if the version of the Bolt server in use does not support it.
+This field contains a short title that can be displayed to the user in the event of an error. The language of the title is based on the locale of the [Bolt request](bolt-request). It may be undefined if no error was thrown or if the version of the Bolt server in use does not support it.
 
 ## message
 This field contains a human-readable description of the response.
 
 ## status
-This field contains the Bolt [status code](status-codes) of the response.
+This field contains the [Bolt status code](bolt-status-codes) of the response.
 
 ## type
 This field contains the type of response.
