@@ -19,7 +19,7 @@ This object represents information about an app. It is returned primarily by the
         bolt_index: String, //the index endpoint for the UI of the app
         bolt_init: String, //Bolt will send Bolt config info to this endpoint when the app starts
         bolt_startup: Boolean, //if true, Bolt runs this app after it boots up
-        bolt_tags: Array<String>, //a collection of labels with which this app can be identified
+        bolt_tags: Array<String> //a collection of labels with which this app can be identified
     }
 }
 </pre>
@@ -32,7 +32,7 @@ The schema here is identical to that of an [app-info object](#app-info), with th
 <pre>
 {
     pid: Number, //the process ID of the process in which the app is running
-    port: Number, //the port on which the app's server is running
+    port: Number //the port on which the app's server is running
 }
 </pre>
 
