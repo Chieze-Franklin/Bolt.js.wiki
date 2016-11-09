@@ -13,7 +13,7 @@ The following endpoints are described here:
 * [GET: /users](#get-users)
 
 ## GET: /
-This is the only UI endpoint exposed by the Bolt server. It is not to be called by apps running on Bolt but is to handle the beginning of a user's interaction with Bolt. This is the endpoint that determines which of the [index](views#index), [login](views#login), [setup](views#setup) views is to be shown.
+This is UI endpoint displays the [home](views#hoome), [login](views#login) views or [setup](views#setup) depending on certain criteria.
 
 ###response
 Response is a HTML page that may contain template information that is processed by an engine like handlebars.
