@@ -17,6 +17,9 @@ If an error occurs during the processing of a request, the JSON response will co
 ## body
 This is the actual body of the response (every other field can be viewed as meta-data). It may be undefined if the endpoint called does not return a body.
 
+## code
+This field contains the [Bolt response code](bolt-response-codes) of the response.
+
 ## error
 This field contains the error object that was thrown during the processing of a request. It may be undefined if no error was thrown.
 
@@ -28,6 +31,3 @@ This field contains a message that can be displayed to the user in the event of 
 
 ## error_user_title
 This field contains a short title that can be displayed to the user in the event of an error. The language of the title is based on the locale of the [Bolt request](bolt-request). It may be undefined if no error was thrown or if the version of the Bolt server in use does not support it.
-
-## code
-This field contains the [Bolt response code](bolt-response-codes) of the response.
