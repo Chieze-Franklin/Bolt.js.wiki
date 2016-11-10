@@ -46,7 +46,20 @@ This object represents a user. It is returned by Bolt endpoints like [/user](API
 <pre>
 {
     blocked: Boolean, //a value to determine if the user has been blocked from accessing Bolt
-    username: String, //the process ID of the process in which the app is running
+    username: String, //the username of the user
     visits: Number //the number of times the user has logged into into Bolt
+}
+</pre>
+
+## user-role
+This object represents a user-role association. It is returned by Bolt endpoints like [/user-role/add](API-AC#post-user-roleadd).
+
+### schema
+<pre>
+{
+    role: String, //the name of the role
+    role_id: ObjectId, //the ID of the role
+    user: String, //the username of the user
+    user_id: ObjectId, //the ID of the user
 }
 </pre>
