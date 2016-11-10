@@ -1,5 +1,7 @@
 # Introduction
-This is a list and description of Bolt response codes.
+This is a list and description of Bolt response codes.  
+
+Note that apart from when checking to see if the code is <code>0</code> (no error) or <code>1000</code> (unknown error), it may be better to check for a range than for an exact number. For instance, it may be better to check if the code is between 200 and 299 (inclusive) than to check if it is 201.
 
 ## Code 0
 This means no error occurred while processing the request.
@@ -14,9 +16,11 @@ Reserved codes.
 Request Error.  
 Bolt found something wrong with the request.
 
-## Codes 200-209
+## Codes 200-299
 User Error.  
 
 | Code | Meaning |
 |:--- |:---|
-| 200 | User not logged in |
+| 200 | Username and/or password missing |
+| 201 | A user with the same username already exists |
+| 202 | Could not save user to the database |
