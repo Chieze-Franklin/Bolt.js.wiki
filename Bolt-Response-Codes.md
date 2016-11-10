@@ -25,3 +25,10 @@ User Error.
 | 201 | A user with the same username already exists |
 | 202 | Could not save user to the database |
 | 203 | Could not retrieve user from the database |
+
+## Codes 300-399
+Access-Control Error.  
+
+| Code | Meaning |
+|:--- |:---|
+| 300 | Username and/or role name missing |
