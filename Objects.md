@@ -40,7 +40,7 @@ The schema here is identical to that of an [app-info object](#app-info), with th
 No schema for error objects yet.
 
 ## user
-This object represents a user. It is returned by Bolt endpoints like [/user](API#get-user) and [/users](API#get-users).
+This object represents a user. It is returned by Bolt endpoints like [/user](API-User#get-user) and [/users](API-User#get-users).
 
 ### schema
 <pre>
