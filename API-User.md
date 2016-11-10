@@ -8,6 +8,15 @@ The following endpoints are described here:
 ## POST: /user/add
 Adds a user to the database.
 
+###request
+A standard [Bolt request](bolt-request).
+<pre>
+{
+	"username" : String,
+	"password" : String
+}
+</pre>
+
 ###response
 * If no error occurs, the <code>code</code> field of the response should be <code>0</code> and the <code>body</code> field of the response should hold the [user object](objects#user) that was logged in.
 * If an error occurs, the <code>code</code> field of the response should not be <code>0</code> and the <code>error</code> field of the response should hold an [error object](objects#error).
