@@ -4,6 +4,7 @@ This is a description of the API exposed by the Bolt server for interacting with
 The following endpoints are described here:
 * [POST: /user/add](#post-useradd)
 * [POST: /user/login](#post-userlogin)
+* [POST: /user/logout](#post-userlogout)
 * [GET: /users](#get-users)
 
 ## POST: /user/add
@@ -46,6 +47,18 @@ A standard [Bolt request](bolt-request).
 
 ###security
 The origin of this request is always checked, and only requests from the native [login view](views#login) are granted.
+
+## POST: /user/logout
+Logs a user out of the system.
+
+###response
+* If no error occurs, the <code>code</code> field of the response should be <code>0</code>.
+
+###security
+The origin of this request is always checked, and only requests from the native [logout view](views#logout) are granted.
+
+###note
+This operation almost always succeeds, and the response may contain neither a <code>body</code> nor an <code>error</code> field.
 
 ## GET: /users
 Returns an array of all registered users.
