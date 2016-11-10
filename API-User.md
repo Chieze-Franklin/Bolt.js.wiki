@@ -9,11 +9,11 @@ The following endpoints are described here:
 Adds a user to the database.
 
 ###response
-* If no error occurs, the <code>code</code> field of the response should be <code>0</code> and the <code>body</code> field of the response should hold an array of [user objects](objects#user).
+* If no error occurs, the <code>code</code> field of the response should be <code>0</code> and the <code>body</code> field of the response should hold the [user object](objects#user) that was logged in.
 * If an error occurs, the <code>code</code> field of the response should not be <code>0</code> and the <code>error</code> field of the response should hold an [error object](objects#error).
 
 ###security
-The sender of this request is always checked, and only requests from the native [login view](views#login) are granted.
+The origin of this request is always checked, and only requests from the native [login view](views#login) are granted.
 
 ###note
 This does not log the user in; it simply adds the user to the database.
