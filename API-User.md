@@ -29,23 +29,23 @@ The origin of this request is always checked, and only requests from the native 
 This does not log the user in; it simply adds the user to the database.
 
 ## POST: /user/login
-	Logs a user into the system.
+Logs a user into the system.
 
-	###request
-	A standard [Bolt request](bolt-request).
-	<pre>
-	{
-		"username" : String,
-		"password" : String
-	}
-	</pre>
+###request
+A standard [Bolt request](bolt-request).
+<pre>
+{
+	"username" : String,
+	"password" : String
+}
+</pre>
 
-	###response
-	* If no error occurs, the <code>code</code> field of the response should be <code>0</code> and the <code>body</code> field of the response should hold the [user object](objects#user) that was logged in.
-	* If an error occurs, the <code>code</code> field of the response should not be <code>0</code> and the <code>error</code> field of the response should hold an [error object](objects#error).
+###response
+* If no error occurs, the <code>code</code> field of the response should be <code>0</code> and the <code>body</code> field of the response should hold the [user object](objects#user) that was logged in.
+* If an error occurs, the <code>code</code> field of the response should not be <code>0</code> and the <code>error</code> field of the response should hold an [error object](objects#error).
 
-	###security
-	The origin of this request is always checked, and only requests from the native [login view](views#login) are granted.
+###security
+The origin of this request is always checked, and only requests from the native [login view](views#login) are granted.
 
 ## GET: /users
 Returns an array of all registered users.
