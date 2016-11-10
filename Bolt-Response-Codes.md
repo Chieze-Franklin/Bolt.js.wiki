@@ -31,4 +31,11 @@ Access-Control Error.
 
 | Code | Meaning |
 |:--- |:---|
-| 300 | Username and/or role name missing |
+| 300 | Role name missing |
+| 301 | A role with the same name already exists |
+| 302 | Could not save role to the database |
+| 303 | Could not retrieve role from the database |
+| 310 | Username and/or role name missing |
+| 311 | A user-role with the same user and role already exists |
+| 312 | Could not save user-role to the database |
+| 313 | Could not retrieve user-role from the database |
