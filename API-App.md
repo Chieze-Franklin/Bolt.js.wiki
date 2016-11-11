@@ -2,23 +2,16 @@
 This is a description of the API exposed by the Bolt server for interacting with apps.
 
 The following endpoints are described here:
-* [POST: /app-get](#post-app-get)
-* [GET: /app-info/:app](#get-app-infoapp)
-* [POST: /app-reg](#post-app-reg)
-* [POST: /app-start](#post-app-start)
+* [POST: /api/app/get](#post-apiappget)
+* [POST: /api/app/reg](#post-apiappreg)
+* [POST: /api/app/start](#post-apiappstart)
+* [GET: /api/app-info/:app](#get-apiapp-infoapp)
 
-## POST: /app-get
+## POST: /api/app/get
 Installs an app from an online repository (current only npm is supported).  
 This endpoint is still experimental.
 
-## GET: /app-info/:app
-Gets the app info of the app with the specified name.
-
-###response
-* If the app is found, the <code>code</code> field of the response should be <code>0</code> and the <code>body</code> field of the response should hold an [app object](objects#app).
-* If the app is not found, the <code>code</code> field of the response should not be <code>0</code> and the <code>error</code> field of the response should hold an [error object](objects#error).
-
-## POST: /app-reg
+## POST: /api/app/reg
 Installs an app from an local repository (current only the node_modules folder is supported).
 
 ###request
@@ -38,7 +31,7 @@ Any app can send a request to this endpoint provided:
 * The user has granted the app [permission to perform an installation](user-permissions#action.install).
 * The user has administrative privileges.
 
-## POST: /app-start
+## POST: /api/app/start
 Starts the server of the app with the specified name.
 
 ###request
@@ -60,3 +53,10 @@ A check is made to see if the current user has the right to start an app. For st
 
 ###note
 Calling this endpoint multiple times for a particular app does not start multiple servers for it; if an app's server is already running a new one will <b>not</b> be started.
+
+## GET: /api/app-info/:app
+Gets the app info of the app with the specified name.
+
+###response
+* If the app is found, the <code>code</code> field of the response should be <code>0</code> and the <code>body</code> field of the response should hold an [app object](objects#app).
+* If the app is not found, the <code>code</code> field of the response should not be <code>0</code> and the <code>error</code> field of the response should hold an [error object](objects#error).
