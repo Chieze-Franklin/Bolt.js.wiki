@@ -24,3 +24,7 @@ The steps involved here are:
 Any app can perform an installation provided:
 * The user has granted the app [permission to perform an installation](user-permissions#action.install).
 * The user has administrative privileges.
+
+## Updating Apps
+
+## Uninstalling Apps
