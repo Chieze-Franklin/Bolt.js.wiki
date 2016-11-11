@@ -20,7 +20,6 @@ This object represents information about an app. It is returned primarily by the
     startup: Boolean, //if true, Bolt runs this app after it boots up
     tags: [String], //a collection of labels with which this app can be searched for
     version: String
-    }
 }
 </pre>
 
