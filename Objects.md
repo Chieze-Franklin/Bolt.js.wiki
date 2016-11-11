@@ -1,36 +1,39 @@
 # Introduction
 This document describes the *schemata* of objects that occur regularly in the Bolt system.
 
-## app-info
-This object represents information about an app. It is returned primarily by the Bolt endpoint [/app-info](API#get-app-infoapp).
+## app
+This object represents information about an app. It is returned primarily by the Bolt endpoint [/app-info](API-App#get-app-infoapp).
 
 ### schema
 <pre>
 {
-    name: String, //the name of the app
-    path: String, //the location of the app relative to the node_modules folder of Bolt
-    appInfo: {
-        name: String, //package name
-        version: String, //package version
-        description: String, //package description
-        main: String, //package main
-        bolt_main: String, //Bolt main
-        bolt_icon: String, //Bolt icon
-        bolt_index: String, //the index endpoint for the UI of the app
-        bolt_init: String, //Bolt will send Bolt config info to this endpoint when the app starts
-        bolt_startup: Boolean, //if true, Bolt runs this app after it boots up
-        bolt_tags: Array<String> //a collection of labels with which this app can be identified
+    name: String, //package name
+    path: String, //the path to the folder containing the *package.json*, relative to the *node_modules* folder
+    main: String, //the file containing ther server
+    description: String,
+    files: Object, //object holder file names and paths exposed by the app
+    icon: String, //app icon
+    index: String, //the index endpoint for the UI of the app
+    ini: String, //Bolt will send Bolt config info to this endpoint when the app starts; formerly 'init' but changed to 'ini' to avoid internal conflicts with mongoose
+    install: String, //called when the app installs
+    package: Object, //the entire package.json for this app at the time of installation
+    startup: Boolean, //if true, Bolt runs this app after it boots up
+    tags: [String], //a collection of labels with which this app can be searched for
+    version: String
     }
 }
 </pre>
 
-## app-start
-This object represents information about an app that is running. It is returned primarily by the Bolt endpoint [/app-start](API#get-app-startapp).
+## context
+This object represents information about the environment in which an app is running. It is returned primarily by the Bolt endpoint [/app-start](API-App#post-app-start).
 
 ### schema
-The schema here is identical to that of an [app-info object](#app-info), with the addition of the following possibly-undefined fields:
+It holds its [app object](#app) in the <code>appInfo</code> field.
 <pre>
 {
+    appInfo: Object, //the app running in this context
+    name: String, //same as appInfo.name
+    path: String, //same as appInfo.path
     pid: Number, //the process ID of the process in which the app is running
     port: Number //the port on which the app's server is running
 }
