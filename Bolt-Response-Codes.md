@@ -39,3 +39,14 @@ Access-Control Error.
 | 311 | A user-role with the same user and role already exists |
 | 312 | Could not save user-role to the database |
 | 313 | Could not retrieve user-role from the database |
+
+## Codes 400-499
+App Error.  
+
+| Code | Meaning |
+|:--- |:---|
+| 400 | App name missing |
+| 401 | An app with the same name already exists |
+| 402 | Could not save app to the database |
+| 403 | Could not retrieve app from the database |
+| 410 | App path missing |
