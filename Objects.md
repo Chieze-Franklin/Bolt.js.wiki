@@ -2,7 +2,7 @@
 This document describes the *schemata* of objects that occur regularly in the Bolt system.
 
 ## app
-This object represents information about an app. It is returned primarily by the Bolt endpoint [/app-info](API-App#get-app-infoapp).
+This object represents information about an app. It is returned primarily by the Bolt endpoint [/app-info](API-App#get-apiapp-infoapp).
 
 ### schema
 <pre>
@@ -25,7 +25,7 @@ This object represents information about an app. It is returned primarily by the
 </pre>
 
 ## context
-This object represents information about the environment in which an app is running. It is returned primarily by the Bolt endpoint [/app-start](API-App#post-app-start).
+This object represents information about the environment in which an app is running. It is returned primarily by the Bolt endpoint [/app-start](API-App#post-apiappstart).
 
 ### schema
 It holds its [app object](#app) in the <code>appInfo</code> field.
