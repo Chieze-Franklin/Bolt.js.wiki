@@ -1,6 +1,6 @@
 #Introduction
 
-This document describes the processes involved in installing an app in the Bolt framework.
+This document describes the processes involved in installing an app in the Bolt framework. You also see how to update and uninstall those apps.
 
 There are two major steps involved in installing an app:
 * [Downloading the app](#downloading-the-app)
