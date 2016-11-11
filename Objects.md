@@ -2,7 +2,7 @@
 This document describes the *schemata* of objects that occur regularly in the Bolt system.
 
 ## app
-This object represents information about an app. It is returned primarily by the Bolt endpoint [/app-info](API-App#get-apiapp-infoapp).
+This object represents information about an app. It is returned primarily by the Bolt endpoint [/api/app-info](API-App#get-apiapp-infoapp).
 
 ### schema
 <pre>
@@ -24,7 +24,7 @@ This object represents information about an app. It is returned primarily by the
 </pre>
 
 ## context
-This object represents information about the environment in which an app is running. It is returned primarily by the Bolt endpoint [/app-start](API-App#post-apiappstart).
+This object represents information about the environment in which an app is running. It is returned primarily by the Bolt endpoint [/api/app-start](API-App#post-apiappstart).
 
 ### schema
 It holds its [app object](#app) in the <code>appInfo</code> field.
@@ -42,7 +42,7 @@ It holds its [app object](#app) in the <code>appInfo</code> field.
 No schema for error objects yet.
 
 ## user
-This object represents a user. It is returned by Bolt endpoints like [/user](API-User#get-user) and [/users](API-User#get-users).
+This object represents a user. It is returned by Bolt endpoints like [/api/user](API-User#get-user) and [/api/users](API-User#get-users).
 
 ### schema
 <pre>
@@ -54,7 +54,7 @@ This object represents a user. It is returned by Bolt endpoints like [/user](API
 </pre>
 
 ## user-role
-This object represents a user-role association. It is returned by Bolt endpoints like [/user-role/add](API-AC#post-user-roleadd).
+This object represents a user-role association. It is returned by Bolt endpoints like [/api/user-role/add](API-AC#post-apiuser-roleadd).
 
 ### schema
 <pre>
