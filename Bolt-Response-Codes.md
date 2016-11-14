@@ -50,3 +50,17 @@ App Error.
 | 402 | Could not save app to the database |
 | 403 | Could not retrieve app from the database |
 | 410 | App path missing |
+| 420 | App port missing |
+
+## Codes 500-599
+App Permission Error.  
+
+## Codes 600-699
+File System Error.  
+
+| Code | Meaning |
+|:--- |:---|
+| 600 | File name missing |
+| 601 | A file with the same name already exists |
+| 602 | Could not save file |
+| 603 | Could not retrieve file |
