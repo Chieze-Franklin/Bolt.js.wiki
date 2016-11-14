@@ -51,6 +51,8 @@ App Error.
 | 403 | Could not retrieve app from the database |
 | 410 | App path missing |
 | 420 | App port missing |
+| 432 | Could not save plugin to the database |
+| 433 | Could not retrieve plugin from the database |
 
 ## Codes 500-599
 App Permission Error.  
