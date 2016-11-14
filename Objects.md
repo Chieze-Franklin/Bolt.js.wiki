@@ -27,14 +27,15 @@ This object represents information about an app. It is returned primarily by the
 This object represents information about the environment in which an app is running. It is returned primarily by the Bolt endpoint [/api/app-start](API-App#post-apiappstart).
 
 ### schema
-It holds its [app object](#app) in the <code>appInfo</code> field.
+It holds its [app object](#app) in the <code>app</code> field.
 <pre>
 {
-    appInfo: Object, //the app running in this context
-    name: String, //same as appInfo.name
-    path: String, //same as appInfo.path
+    app: Object, //the app running in this context
+    name: String, //same as app.name
+    path: String, //same as app.path
     pid: Number, //the process ID of the process in which the app is running
-    port: Number //the port on which the app's server is running
+    port: Number, //the port on which the app's server is running
+    host: String //the host on which the app's server is running
 }
 </pre>
 
@@ -47,7 +48,7 @@ This object represents a user. It is returned by Bolt endpoints like [/api/user]
 ### schema
 <pre>
 {
-    blocked: Boolean, //a value to determine if the user has been blocked from accessing Bolt
+    isBlocked: Boolean, //a value to determine if the user has been blocked from accessing Bolt
     username: String, //the username of the user
     visits: Number //the number of times the user has logged into into Bolt
 }
