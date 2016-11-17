@@ -2,12 +2,12 @@
 This is a description of the API exposed by the Bolt server for interacting with users.
 
 The following endpoints are described here:
-* [POST: /api/user/add](#post-apiuseradd)
+* [POST: /api/user](#post-apiuser)
 * [POST: /api/user/login](#post-apiuserlogin)
 * [POST: /api/user/logout](#post-apiuserlogout)
 * [GET: /api/users](#get-apiusers)
 
-## POST: /api/user/add
+## POST: /api/user
 Adds a user to the database.
 
 ###request
