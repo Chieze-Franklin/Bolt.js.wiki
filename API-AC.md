@@ -2,9 +2,9 @@
 This is a description of the API exposed by the Bolt server for handling access control.
 
 The following endpoints are described here:
-* [POST: /api/user-role/add](#post-apiuser-roleadd)
+* [POST: /api/user-role](#post-apiuser-role)
 
-## POST: /api/user-role/add
+## POST: /api/user-role
 Adds a user-role association to the database. In other words, this associates a user with a role.
 
 ###request
