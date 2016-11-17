@@ -9,6 +9,7 @@ This object represents information about an app. It is returned primarily by the
 {
     name: String, //package name
     path: String, //the path to the folder containing the *package.json*, relative to the *node_modules* folder
+    title: String, //the user-friendly title for the app
     main: String, //the file containing ther server
     description: String,
     files: Object, //object holder file names and paths exposed by the app
